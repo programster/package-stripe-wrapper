@@ -1,5 +1,6 @@
 # Upgrading
 
+- [From 1.0.0-alpha.3 to 1.0.0-alpha.4](#from-100-alpha3-to-100-alpha4)
 - [From 0.2.x to 1.0.0](#from-02x-to-100)
     - [What the methods return](#what-the-methods-return)
     - [Checkout sessions](#checkout-sessions)
@@ -19,6 +20,10 @@ What changed in each release, and what, if anything, you need to change in your 
 
 Composer treats each `0.x` minor version like a major one, so a project requiring `^0.1.0` won't be upgraded to
 `0.2.0` by itself: change it to `^0.2`.
+
+## From 1.0.0-alpha.3 to 1.0.0-alpha.4
+It works with `programster/collections` 4.x as well as 3.x, so a project that uses 4.x can install it. Nothing needs
+changing: 4.0 only changed maps, which this package doesn't use.
 
 ## From 0.2.x to 1.0.0
 1.0.0 returns this package's own typed models, rather than the Stripe SDK's objects, and gets every result from a list,
